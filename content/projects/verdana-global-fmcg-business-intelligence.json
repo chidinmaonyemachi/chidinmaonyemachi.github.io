@@ -33,5 +33,6 @@
   "outcome": "A six-page interactive Power BI report supported by project documentation, a data dictionary, dashboard screenshots, analytical methodology and business recommendations. The project demonstrates an end-to-end BI workflow using a clearly labelled synthetic business scenario.",
   "githubUrl": "https://github.com/chidinmaonyemachi/Verdana-Global-FMCG-Business-Intelligence",
   "dashboardUrl": "https://app.powerbi.com/view?r=eyJrIjoiNGEwYTY0OWYtMTI5ZC00ZDQxLTk5OTgtOTI5MzE1ZTA1OTljIiwidCI6ImFlNDgwMGI4LTExODgtNDE3YS04NDcxLWMwMzRmM2ZiNzU4YSJ9",
-  "image": "https://raw.githubusercontent.com/chidinmaonyemachi/Verdana-Global-FMCG-Business-Intelligence/main/Dashboard_Screenshots/01_Executive_Overview.png"
+  "image": "https://raw.githubusercontent.com/chidinmaonyemachi/Verdana-Global-FMCG-Business-Intelligence/main/Dashboard_Screenshots/01_Executive_Overview.png",
+  "featuredOrder": 0
 }
