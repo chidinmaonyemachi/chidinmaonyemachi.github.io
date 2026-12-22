@@ -168,7 +168,11 @@ function renderProjects(projects) {
 
   const published = projects
     .filter(project => project.published !== false)
-    .sort((a, b) => Number(Boolean(b.featured)) - Number(Boolean(a.featured)));
+    .sort((a, b) => {
+      const priorityA = Number.isFinite(a.featuredOrder) ? a.featuredOrder : 999;
+      const priorityB = Number.isFinite(b.featuredOrder) ? b.featuredOrder : 999;
+      return priorityA - priorityB || Number(Boolean(b.featured)) - Number(Boolean(a.featured));
+    });
 
   published.forEach((project, index) => {
     const card = element("article", "card project");
