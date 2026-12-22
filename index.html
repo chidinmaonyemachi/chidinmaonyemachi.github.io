@@ -126,6 +126,24 @@
     </div>
   </section>
 
+  <section id="about" style="background:var(--surface);border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">A little about me</div>
+        <h2 id="homeAboutHeadline">About me</h2>
+        <p id="homeAboutIntroduction" class="lead"></p>
+      </div>
+      <div class="about-grid" id="homeAboutGrid">
+        <article class="panel"><h3>Professional background</h3><p class="copy" id="homeAboutBackground"></p></article>
+        <div class="stack">
+          <article class="panel"><h3>My approach to data</h3><p class="copy" id="homeAboutApproach"></p></article>
+          <article class="panel"><h3>Career goals</h3><p class="copy" id="homeAboutGoals"></p></article>
+        </div>
+      </div>
+      <p class="note"><a class="textlink" href="about.html">Read more about me →</a></p>
+    </div>
+  </section>
+
   <section id="skills" style="background:var(--surface);border-block:1px solid var(--line)">
     <div class="wrap">
       <div class="section-head"><div class="eyebrow">Toolkit</div><h2>Skills & tools</h2><p>Tools and techniques I use across data preparation, analysis, visualisation and reporting.</p></div>
@@ -193,6 +211,28 @@
   document.querySelectorAll('#navlinks a').forEach(a => a.addEventListener('click', () => document.getElementById('navlinks').classList.remove('open')));
 
   document.getElementById('year').textContent = new Date().getFullYear();
+  async function loadHomeAbout() {
+    try {
+      const response = await fetch("data/about.json", { cache: "no-store" });
+      if (!response.ok) throw new Error("About content unavailable");
+      const about = await response.json();
+      const fields = {
+        homeAboutHeadline: about.headline,
+        homeAboutIntroduction: about.introduction,
+        homeAboutBackground: about.professionalBackground,
+        homeAboutApproach: about.approach,
+        homeAboutGoals: about.careerGoals
+      };
+      Object.entries(fields).forEach(([id, value]) => {
+        const node = document.getElementById(id);
+        if (node && value) node.textContent = value;
+      });
+    } catch (error) {
+      console.error("Could not load homepage About section:", error);
+    }
+  }
+  loadHomeAbout();
+
 </script>
 
 <script src="portfolio.js"></script>
