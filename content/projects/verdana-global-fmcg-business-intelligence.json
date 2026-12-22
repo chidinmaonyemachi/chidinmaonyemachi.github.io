@@ -1,0 +1,37 @@
+{
+  "title": "Verdana Global FMCG Business Intelligence",
+  "category": "FMCG Business Intelligence",
+  "overview": "Developed an end-to-end Power BI business intelligence solution for a simulated Nigerian FMCG company, comparing January–November 2025 with January–November 2026. The six-page report brings together sales, product performance, regional and channel analysis, inventory and supply chain, marketing and customer analytics, and strategic performance indicators.",
+  "businessProblem": "FMCG businesses need a consolidated view of commercial and operational performance across products, markets, sales channels, customers and inventory. For this portfolio project, I created a synthetic Nigerian FMCG business case and developed an interactive reporting solution to demonstrate how structured data modelling, DAX measures and visual analytics can support performance monitoring and management decision-making. All company records and business figures are synthetic and do not represent a real organisation.",
+  "tools": [
+    "Microsoft Power BI",
+    "Microsoft Excel",
+    "DAX",
+    "Power Query",
+    "Data Modelling",
+    "KPI Development",
+    "Year-over-Year Analysis",
+    "Price-Volume-Mix Analysis",
+    "Business Intelligence"
+  ],
+  "featured": true,
+  "published": true,
+  "methodology": [
+    "Organised and prepared the synthetic FMCG data in Microsoft Excel.",
+    "Integrated the business datasets into Power BI and developed a dimensional data model.",
+    "Created DAX measures for core KPIs, year-over-year comparisons, profitability and strategic performance analysis.",
+    "Designed six interactive dashboard pages covering executive overview; sales and product performance; regional and channel performance; inventory and supply chain; marketing and customer analytics; and strategic business intelligence.",
+    "Interpreted dashboard outputs and documented findings, limitations and business recommendations."
+  ],
+  "keyFindings": [
+    "The Executive Overview consolidates headline business KPIs and comparative performance indicators.",
+    "Sales and Product Performance supports analysis of revenue, product and category contribution, and profitability.",
+    "Regional and Channel Performance enables comparison across Nigerian geographical markets and sales channels.",
+    "Inventory and Supply Chain brings operational indicators into the same reporting solution.",
+    "Marketing and Customer Analytics and Strategic Business Intelligence extend the analysis to customer, campaign, target, growth, risk and Price-Volume-Mix perspectives."
+  ],
+  "outcome": "A six-page interactive Power BI report supported by project documentation, a data dictionary, dashboard screenshots, analytical methodology and business recommendations. The project demonstrates an end-to-end BI workflow using a clearly labelled synthetic business scenario.",
+  "githubUrl": "https://github.com/chidinmaonyemachi/Verdana-Global-FMCG-Business-Intelligence",
+  "dashboardUrl": "https://app.powerbi.com/view?r=eyJrIjoiNGEwYTY0OWYtMTI5ZC00ZDQxLTk5OTgtOTI5MzE1ZTA1OTljIiwidCI6ImFlNDgwMGI4LTExODgtNDE3YS04NDcxLWMwMzRmM2ZiNzU4YSJ9",
+  "image": "https://raw.githubusercontent.com/chidinmaonyemachi/Verdana-Global-FMCG-Business-Intelligence/main/Dashboard_Screenshots/01_Executive_Overview.png"
+}
